@@ -22,18 +22,22 @@
 <!-- flow:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <img src="assets/flow-light.svg" alt="開発フローの図。要件定義（fushin） → 設計（toryo） → 実装（pipe-in・konomi、11/21 更新） → 点検（takumi）。工程の区切りごとに人がレビューする。" width="100%">
+  <img src="assets/flow-light.svg" alt="開発フローの図。要件定義（fushin） → 設計（toryo） → 実装（pipe-in・konomi、12/09 更新） → 点検（takumi）。工程の区切りごとに人がレビューする。" width="100%">
 </picture>
 
 | 工程 | プラグイン | 内容 | 更新 |
 | --- | --- | --- | --- |
 | 要件定義 | [fushin](https://github.com/nok-Inc-jp/nok-plugins) | 業務をヒアリングし、要件シートにまとめる | — |
 | 設計 | [toryo](https://github.com/nok-Inc-jp/nok-plugins) | 構成・認証・バックアップ・運用を決める | — |
-| 実装 | [pipe-in](https://github.com/nok-Inc-jp/nok-pipe-in) | 要件定義から検証までを流す開発パイプライン | 11/21 |
+| 実装 | [pipe-in](https://github.com/nok-Inc-jp/nok-pipe-in) | 要件定義から検証までを流す開発パイプライン | **12/09** |
 | 実装 | [konomi](https://github.com/nok-Inc-jp/nok-plugins) | 日本語 UI のフロントエンドを一貫して作る | — |
 | 点検 | [takumi](https://github.com/nok-Inc-jp/nok-plugins) | セキュリティを点検してレポートする | — |
 | その他 | [fude](https://github.com/nok-Inc-jp/nok-plugins) | 原稿をサイト・Zenn・Qiita・note 向けに書き出す | — |
 | その他 | [ranbiki](https://github.com/nok-Inc-jp/nok-plugins) | 上位モデルの解き方を下位モデルで再現する | — |
+| その他 | [kanna](https://github.com/nok-Inc-jp/nok-plugins) | プラグインのハーネス（スキル・エージェント・フック・eval）を公式の指針と eval の作法で点検し、足りない eval を設計し、費用に上限を置いて下位の… | **12/09** |
+| その他 | [koe](https://github.com/nok-Inc-jp/nok-plugins) | プラグインを使っていて気づいたことをその場で声として残し、束ねて知識・Issue・eval のケース候補に振り分ける。MAPE-K の輪で、使うほど知識（回避… | **12/09** |
+| その他 | [kenbun](https://github.com/nok-Inc-jp/nok-plugins) | 今ある業務アプリを改修する前の入口。コードを読んで現況（作り・権限・データ・テストの有無）を 1 枚にまとめ、変える所の今の動きをテストに写して、仕様を決める… | **12/09** |
+| その他 | [zumen](https://github.com/nok-Inc-jp/nok-plugins) | 仕様を正として作る（仕様駆動開発・SDD）。機能の仕様を要件 ID と受け入れ条件の表にまとめ、タスクに分け、テストを先に書いて実装し、仕様とコードのずれを点… | — |
 <!-- flow:end -->
 
 ## 開発状況
@@ -41,24 +45,24 @@
 <!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 95 件（公開リポジトリ）。今週は 0 件。今週更新があったリポジトリは 1 件。" width="100%">
+  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 118 件（公開リポジトリ）。今週は 11 件。今週更新があったリポジトリは 2 件。" width="100%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
-  <img src="assets/weeks-light.svg" alt="週ごとにマージした PR の棒グラフ。09/07 の週から今週までの12週分。最も多いのは 10/19 の週の 45 件。" width="100%">
+  <img src="assets/weeks-light.svg" alt="週ごとにマージした PR の棒グラフ。09/21 の週から今週までの12週分。最も多いのは 10/19 の週の 45 件。" width="100%">
 </picture>
 
-<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-11-27</sub>
+<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-10</sub>
 <!-- activity:end -->
 
 ### 最近の更新
 
 <!-- recent:start -->
-- 11/21 · **nok-plugins** · [fushin・toryo・takumi を一覧に足す](https://github.com/nok-Inc-jp/nok-plugins/pull/7)
-- 11/21 · **nok-plugins** · [雛形を公式ディレクトリの基準に合わせ、雛形との差を見る道具を足す](https://github.com/nok-Inc-jp/nok-plugins/pull/5)
-- 11/20 · **nok-pipe-in** · [antenna の回が、公式の文書が根拠の小さな変更だけを自分で main に入れる（D0101）](https://github.com/nok-Inc-jp/nok-pipe-in/pull/158)
-- 11/16 · **nok-plugins** · [fude（記事を書くプラグイン）を足す](https://github.com/nok-Inc-jp/nok-plugins/pull/4)
-- 11/14 · **nok-pipe-in** · [プラグインの eval の採点の取りこぼしを直し、見本と残した記録への当て直しと haiku のラウンドで確かめる（D…](https://github.com/nok-Inc-jp/nok-pipe-in/pull/154)
+- 12/09 · **nok-plugins** · [kenbun 0.1.0：今あるアプリを改修する前の入口（現況メモと、今の動きの写し）](https://github.com/nok-Inc-jp/nok-plugins/pull/24)
+- 12/09 · **nok-plugins** · [kanna 0.5.0：Stop フックの証明を時刻と git の状態まで広げ、mutate を並べて流す](https://github.com/nok-Inc-jp/nok-plugins/pull/23)
+- 12/09 · **nok-plugins** · [案内ページに zumen（図面）を足す](https://github.com/nok-Inc-jp/nok-plugins/pull/22)
+- 12/09 · **nok-pipe-in** · [D0104：検査の道具の写し（tools/kanna\_prove.py）を新しい版にそろえる](https://github.com/nok-Inc-jp/nok-pipe-in/pull/169)
+- 12/09 · **nok-plugins** · [site：アイコンを pipe-in のロゴの形にそろえ、案内ページも pipe-in の色に](https://github.com/nok-Inc-jp/nok-plugins/pull/13)
 <!-- recent:end -->
 
 ## クイックスタート
