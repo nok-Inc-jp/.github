@@ -35,7 +35,7 @@
 | その他 | [fude](https://github.com/nok-Inc-jp/nok-plugins) | 原稿をサイト・Zenn・Qiita・note 向けに書き出す | — |
 | その他 | [ranbiki](https://github.com/nok-Inc-jp/nok-plugins) | 上位モデルの解き方を下位モデルで再現する | — |
 | その他 | [kanna](https://github.com/nok-Inc-jp/nok-plugins) | プラグインのハーネス（スキル・エージェント・フック・eval）を公式の指針と eval の作法で点検し、足りない eval を設計し、費用に上限を置いて下位の… | **12/09** |
-| その他 | [koe](https://github.com/nok-Inc-jp/nok-plugins) | プラグインを使っていて気づいたことをその場で声として残し、束ねて知識・Issue・eval のケース候補に振り分ける。MAPE-K の輪で、使うほど知識（回避… | **12/09** |
+| その他 | [koe](https://github.com/nok-Inc-jp/nok-plugins) | プラグインを使っていて気づいたことをその場で声として残し、束ねて知識・Issue・eval のケース候補に振り分ける。MAPE-K の輪で、使うほど知識（回避… | **12/10** |
 | その他 | [kenbun](https://github.com/nok-Inc-jp/nok-plugins) | 今ある業務アプリを改修する前の入口。コードを読んで現況（作り・権限・データ・テストの有無）を 1 枚にまとめ、変える所の今の動きをテストに写して、仕様を決める… | **12/09** |
 | その他 | [zumen](https://github.com/nok-Inc-jp/nok-plugins) | 仕様を正として作る（仕様駆動開発・SDD）。機能の仕様を要件 ID と受け入れ条件の表にまとめ、タスクに分け、テストを先に書いて実装し、仕様とコードのずれを点… | — |
 <!-- flow:end -->
@@ -45,7 +45,7 @@
 <!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 118 件（公開リポジトリ）。今週は 11 件。今週更新があったリポジトリは 2 件。" width="100%">
+  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 122 件（公開リポジトリ）。今週は 15 件。今週更新があったリポジトリは 2 件。" width="100%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
@@ -58,11 +58,11 @@
 ### 最近の更新
 
 <!-- recent:start -->
+- 12/10 · **nok-plugins** · [結合テストと総合テスト：全部を一緒に入れたときの確かめ](https://github.com/nok-Inc-jp/nok-plugins/pull/28)
+- 12/10 · **nok-plugins** · [check\_all：一覧の全部のプラグインを、ここの最新の物差しで確かめる](https://github.com/nok-Inc-jp/nok-plugins/pull/27)
+- 12/10 · **nok-plugins** · [docker：中で本物の eval を流して確かめた回を台帳に残し、使い方の例を直す](https://github.com/nok-Inc-jp/nok-plugins/pull/26)
+- 12/10 · **nok-plugins** · [docker：check.sh と eval を、CI と同じ版・root でない利用者・囲える形で流す環境](https://github.com/nok-Inc-jp/nok-plugins/pull/25)
 - 12/09 · **nok-plugins** · [kenbun 0.1.0：今あるアプリを改修する前の入口（現況メモと、今の動きの写し）](https://github.com/nok-Inc-jp/nok-plugins/pull/24)
-- 12/09 · **nok-plugins** · [kanna 0.5.0：Stop フックの証明を時刻と git の状態まで広げ、mutate を並べて流す](https://github.com/nok-Inc-jp/nok-plugins/pull/23)
-- 12/09 · **nok-plugins** · [案内ページに zumen（図面）を足す](https://github.com/nok-Inc-jp/nok-plugins/pull/22)
-- 12/09 · **nok-pipe-in** · [D0104：検査の道具の写し（tools/kanna\_prove.py）を新しい版にそろえる](https://github.com/nok-Inc-jp/nok-pipe-in/pull/169)
-- 12/09 · **nok-plugins** · [site：アイコンを pipe-in のロゴの形にそろえ、案内ページも pipe-in の色に](https://github.com/nok-Inc-jp/nok-plugins/pull/13)
 <!-- recent:end -->
 
 ## クイックスタート
