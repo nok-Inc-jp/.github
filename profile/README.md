@@ -37,7 +37,7 @@
 | その他 | [kanna](https://github.com/nok-Inc-jp/nok-plugins) | プラグインのハーネス（スキル・エージェント・フック・eval）を公式の指針と eval の作法で点検し、足りない eval を設計し、費用に上限を置いて下位の… | **12/09** |
 | その他 | [koe](https://github.com/nok-Inc-jp/nok-plugins) | プラグインを使っていて気づいたことをその場で声として残し、束ねて知識・Issue・eval のケース候補に振り分ける。MAPE-K の輪で、使うほど知識（回避… | **12/10** |
 | その他 | [kenbun](https://github.com/nok-Inc-jp/nok-plugins) | 今ある業務アプリを改修する前の入口。コードを読んで現況（作り・権限・データ・テストの有無）を 1 枚にまとめ、変える所の今の動きをテストに写して、仕様を決める… | **12/09** |
-| その他 | [zumen](https://github.com/nok-Inc-jp/nok-plugins) | 仕様を正として作る（仕様駆動開発・SDD）。機能の仕様を要件 ID と受け入れ条件の表にまとめ、タスクに分け、テストを先に書いて実装し、仕様とコードのずれを点… | — |
+| その他 | [zumen](https://github.com/nok-Inc-jp/nok-plugins) | 仕様を正として作る（仕様駆動開発・SDD）。機能の仕様を要件 ID と受け入れ条件の表にまとめ、人が読んで確定にし、タスクに分け、テストを先に書いて実装し、仕… | — |
 <!-- flow:end -->
 
 ## 開発状況
@@ -45,24 +45,24 @@
 <!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 122 件（公開リポジトリ）。今週は 15 件。今週更新があったリポジトリは 2 件。" width="100%">
+  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 124 件（公開リポジトリ）。今週は 17 件。今週更新があったリポジトリは 2 件。" width="100%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
   <img src="assets/weeks-light.svg" alt="週ごとにマージした PR の棒グラフ。09/21 の週から今週までの12週分。最も多いのは 10/19 の週の 45 件。" width="100%">
 </picture>
 
-<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-10</sub>
+<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-11</sub>
 <!-- activity:end -->
 
 ### 最近の更新
 
 <!-- recent:start -->
+- 12/11 · **nok-plugins** · [案内ページ：zumen 0.4.0 の確定の手と入口を載せる](https://github.com/nok-Inc-jp/nok-plugins/pull/30)
+- 12/11 · **nok-plugins** · [直した後の結果と、やったことの時系列のレポートを足す](https://github.com/nok-Inc-jp/nok-plugins/pull/29)
 - 12/10 · **nok-plugins** · [結合テストと総合テスト：全部を一緒に入れたときの確かめ](https://github.com/nok-Inc-jp/nok-plugins/pull/28)
 - 12/10 · **nok-plugins** · [check\_all：一覧の全部のプラグインを、ここの最新の物差しで確かめる](https://github.com/nok-Inc-jp/nok-plugins/pull/27)
 - 12/10 · **nok-plugins** · [docker：中で本物の eval を流して確かめた回を台帳に残し、使い方の例を直す](https://github.com/nok-Inc-jp/nok-plugins/pull/26)
-- 12/10 · **nok-plugins** · [docker：check.sh と eval を、CI と同じ版・root でない利用者・囲える形で流す環境](https://github.com/nok-Inc-jp/nok-plugins/pull/25)
-- 12/09 · **nok-plugins** · [kenbun 0.1.0：今あるアプリを改修する前の入口（現況メモと、今の動きの写し）](https://github.com/nok-Inc-jp/nok-plugins/pull/24)
 <!-- recent:end -->
 
 ## クイックスタート
