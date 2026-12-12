@@ -35,7 +35,7 @@ jobs:
       - name: データを集めて README と画像を更新
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }} # 公開リポジトリの読み取りは標準のトークンで足りる
-          # 設定されている場合のみ、非公開リポジトリの件数とプラグインの更新日も集計する（名前や内容は出力しない）
+          # 設定されている場合のみ、非公開リポジトリの件数も集計する（名前や内容は出力しない）
           ACTIVITY_TOKEN: ${{ secrets.ACTIVITY_TOKEN }}
         run: python3 scripts/update_profile.py --org "${{ github.repository_owner }}" --readme profile/README.md
 
