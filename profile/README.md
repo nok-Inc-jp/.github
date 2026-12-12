@@ -22,22 +22,11 @@
 <!-- flow:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <img src="assets/flow-light.svg" alt="開発フローの図。要件定義（fushin） → 設計（toryo） → 実装（pipe-in・konomi、12/09 更新） → 点検（takumi）。工程の区切りごとに人がレビューする。" width="100%">
+  <img src="assets/flow-light.svg" alt="開発フローの図。要件定義（なし） → 設計（なし） → 実装（なし） → 点検（なし）。工程の区切りごとに人がレビューする。" width="100%">
 </picture>
 
 | 工程 | プラグイン | 内容 | 更新 |
 | --- | --- | --- | --- |
-| 要件定義 | [fushin](https://github.com/nok-Inc-jp/nok-plugins) | 業務をヒアリングし、要件シートにまとめる | — |
-| 設計 | [toryo](https://github.com/nok-Inc-jp/nok-plugins) | 構成・認証・バックアップ・運用を決める | — |
-| 実装 | [pipe-in](https://github.com/nok-Inc-jp/nok-pipe-in) | 要件定義から検証までを流す開発パイプライン | **12/09** |
-| 実装 | [konomi](https://github.com/nok-Inc-jp/nok-plugins) | 日本語 UI のフロントエンドを一貫して作る | — |
-| 点検 | [takumi](https://github.com/nok-Inc-jp/nok-plugins) | セキュリティを点検してレポートする | — |
-| その他 | [fude](https://github.com/nok-Inc-jp/nok-plugins) | 原稿をサイト・Zenn・Qiita・note 向けに書き出す | — |
-| その他 | [ranbiki](https://github.com/nok-Inc-jp/nok-plugins) | 上位モデルの解き方を下位モデルで再現する | — |
-| その他 | [kanna](https://github.com/nok-Inc-jp/nok-plugins) | プラグインのハーネス（スキル・エージェント・フック・eval）を公式の指針と eval の作法で点検し、足りない eval を設計し、費用に上限を置いて下位の… | **12/09** |
-| その他 | [koe](https://github.com/nok-Inc-jp/nok-plugins) | プラグインを使っていて気づいたことをその場で声として残し、束ねて知識・Issue・eval のケース候補に振り分ける。MAPE-K の輪で、使うほど知識（回避… | **12/10** |
-| その他 | [kenbun](https://github.com/nok-Inc-jp/nok-plugins) | 今ある業務アプリを改修する前の入口。コードを読んで現況（作り・権限・データ・テストの有無）を 1 枚にまとめ、変える所の今の動きをテストに写して、仕様を決める… | **12/09** |
-| その他 | [zumen](https://github.com/nok-Inc-jp/nok-plugins) | 仕様を正として作る（仕様駆動開発・SDD）。機能の仕様を要件 ID と受け入れ条件の表にまとめ、人が読んで確定にし、タスクに分け、テストを先に書いて実装し、仕… | — |
 <!-- flow:end -->
 
 ## 開発状況
@@ -45,24 +34,24 @@
 <!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 124 件（公開リポジトリ）。今週は 17 件。今週更新があったリポジトリは 2 件。" width="100%">
+  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 94 件（公開リポジトリ）。今週は 3 件。今週更新があったリポジトリは 1 件。" width="100%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
   <img src="assets/weeks-light.svg" alt="週ごとにマージした PR の棒グラフ。09/21 の週から今週までの12週分。最も多いのは 10/19 の週の 45 件。" width="100%">
 </picture>
 
-<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-11</sub>
+<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-12</sub>
 <!-- activity:end -->
 
 ### 最近の更新
 
 <!-- recent:start -->
-- 12/11 · **nok-plugins** · [案内ページ：zumen 0.4.0 の確定の手と入口を載せる](https://github.com/nok-Inc-jp/nok-plugins/pull/30)
-- 12/11 · **nok-plugins** · [直した後の結果と、やったことの時系列のレポートを足す](https://github.com/nok-Inc-jp/nok-plugins/pull/29)
-- 12/10 · **nok-plugins** · [結合テストと総合テスト：全部を一緒に入れたときの確かめ](https://github.com/nok-Inc-jp/nok-plugins/pull/28)
-- 12/10 · **nok-plugins** · [check\_all：一覧の全部のプラグインを、ここの最新の物差しで確かめる](https://github.com/nok-Inc-jp/nok-plugins/pull/27)
-- 12/10 · **nok-plugins** · [docker：中で本物の eval を流して確かめた回を台帳に残し、使い方の例を直す](https://github.com/nok-Inc-jp/nok-plugins/pull/26)
+- 12/09 · **nok-pipe-in** · [D0104：検査の道具の写し（tools/kanna\_prove.py）を新しい版にそろえる](https://github.com/nok-Inc-jp/nok-pipe-in/pull/169)
+- 12/09 · **nok-pipe-in** · [外の命令にあるフックを証明に入れ、道具の写しの確かめを CI に足す（D0104）](https://github.com/nok-Inc-jp/nok-pipe-in/pull/168)
+- 12/04 · **nok-pipe-in** · [実行パネルの進む動きとやり直しの見せ方を設定で選び、点滅をなくして止めるボタンと読み上げを足す（D0102）](https://github.com/nok-Inc-jp/nok-pipe-in/pull/163)
+- 11/20 · **nok-pipe-in** · [antenna の回が、公式の文書が根拠の小さな変更だけを自分で main に入れる（D0101）](https://github.com/nok-Inc-jp/nok-pipe-in/pull/158)
+- 11/14 · **nok-pipe-in** · [プラグインの eval の採点の取りこぼしを直し、見本と残した記録への当て直しと haiku のラウンドで確かめる（D…](https://github.com/nok-Inc-jp/nok-pipe-in/pull/154)
 <!-- recent:end -->
 
 ## クイックスタート

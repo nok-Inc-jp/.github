@@ -40,35 +40,30 @@
   </g>
   <text x="672.3" y="257.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">12</text>
   <text x="672.3" y="352" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#a9bfdd" text-anchor="middle">11/02</text>
-  <clipPath id="w7"><rect x="738.0" y="245.2" width="46" height="74.8" rx="6"/></clipPath>
+  <clipPath id="w7"><rect x="738.0" y="258.4" width="46" height="61.6" rx="6"/></clipPath>
   <g clip-path="url(#w7)">
-    <rect x="738.0" y="245.2" width="46" height="74.8" fill="#7cc0ff"/>
+    <rect x="738.0" y="258.4" width="46" height="61.6" fill="#7cc0ff"/>
   </g>
-  <text x="761.0" y="235.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">17</text>
+  <text x="761.0" y="248.39999999999998" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">14</text>
   <text x="761.0" y="352" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#a9bfdd" text-anchor="middle">11/09</text>
-  <clipPath id="w8"><rect x="826.7" y="293.6" width="46" height="26.4" rx="6"/></clipPath>
+  <clipPath id="w8"><rect x="826.7" y="311.2" width="46" height="8.8" rx="6"/></clipPath>
   <g clip-path="url(#w8)">
-    <rect x="826.7" y="293.6" width="46" height="26.4" fill="#7cc0ff"/>
+    <rect x="826.7" y="311.2" width="46" height="8.8" fill="#7cc0ff"/>
   </g>
-  <text x="849.7" y="283.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">6</text>
+  <text x="849.7" y="301.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">2</text>
   <text x="849.7" y="352" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#a9bfdd" text-anchor="middle">11/16</text>
-  <clipPath id="w9"><rect x="915.3" y="315.6" width="46" height="4.4" rx="6"/></clipPath>
-  <g clip-path="url(#w9)">
-    <rect x="915.3" y="315.6" width="46" height="4.4" fill="#7cc0ff"/>
-  </g>
-  <text x="938.3" y="305.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">1</text>
   <text x="938.3" y="352" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#a9bfdd" text-anchor="middle">11/23</text>
-  <clipPath id="w10"><rect x="1004.0" y="271.6" width="46" height="48.4" rx="6"/></clipPath>
+  <clipPath id="w10"><rect x="1004.0" y="306.8" width="46" height="13.2" rx="6"/></clipPath>
   <g clip-path="url(#w10)">
-    <rect x="1004.0" y="271.6" width="46" height="48.4" fill="#7cc0ff"/>
+    <rect x="1004.0" y="306.8" width="46" height="13.2" fill="#7cc0ff"/>
   </g>
-  <text x="1027.0" y="261.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">11</text>
+  <text x="1027.0" y="296.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">3</text>
   <text x="1027.0" y="352" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#a9bfdd" text-anchor="middle">11/30</text>
-  <clipPath id="w11"><rect x="1092.7" y="245.2" width="46" height="74.8" rx="6"/></clipPath>
+  <clipPath id="w11"><rect x="1092.7" y="306.8" width="46" height="13.2" rx="6"/></clipPath>
   <g clip-path="url(#w11)">
-    <rect x="1092.7" y="245.2" width="46" height="74.8" fill="#7cc0ff"/>
+    <rect x="1092.7" y="306.8" width="46" height="13.2" fill="#7cc0ff"/>
   </g>
-  <text x="1115.7" y="235.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">17</text>
+  <text x="1115.7" y="296.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fafbfe" text-anchor="middle">3</text>
   <text x="1115.7" y="352" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#fafbfe" text-anchor="middle">12/07</text>
   <text x="1160" y="382" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif" font-size="16" fill="#a9bfdd" text-anchor="end">週は月曜はじまり（日本時間）。右端が今週。</text>
 </svg>
