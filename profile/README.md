@@ -34,14 +34,14 @@
 <!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 94 件（公開リポジトリ）。今週は 3 件。今週更新があったリポジトリは 1 件。" width="100%">
+  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 96 件（公開リポジトリ）。今週は 5 件。今週更新があったリポジトリは 1 件。" width="100%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
   <img src="assets/weeks-light.svg" alt="週ごとにマージした PR の棒グラフ。09/21 の週から今週までの12週分。最も多いのは 10/19 の週の 45 件。" width="100%">
 </picture>
 
-<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-12</sub>
+<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-13</sub>
 <!-- activity:end -->
 
 ### 最近の更新
