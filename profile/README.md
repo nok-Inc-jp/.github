@@ -5,29 +5,49 @@
   </picture>
 </p>
 
-<p align="center">株式会社ノックは、北海道札幌市のソフトウェア開発会社です。<br>Web・スマホアプリ、組み込み・制御システム、AI・データ活用の開発を行っています。<br>GitHub では、AI を活用した開発を支援する自社ツールを公開しています。</p>
+<p align="center">株式会社ノックは、北海道札幌市のソフトウェア開発会社です。<br>Web・スマホアプリ・組み込みの開発と、AI を業務に生かすお手伝いをしています。<br>GitHub では、AI を使った開発を支える自社ツールを公開しています。</p>
 
 <p align="center">
-  <a href="https://nok-inc.jp">Webサイト</a> ·
-  <a href="https://github.com/nok-Inc-jp/nok-pipe-in">nok-pipe-in</a> ·
-  <a href="https://github.com/nok-Inc-jp/nok-plugins">nok-plugins</a> ·
-  <a href="https://nok-inc.jp/recruit">採用情報</a> ·
-  <a href="https://nok-inc.jp/contact">お問い合わせ</a>
+  <a href="https://www.nok-inc.jp">Webサイト</a> ·
+  <a href="https://www.nok-inc.jp/services">サービス</a> ·
+  <a href="https://www.nok-inc.jp/recruit">採用情報</a> ·
+  <a href="https://www.nok-inc.jp/contact">お問い合わせ</a>
 </p>
 
-## 開発フロー
+## 事業内容
 
-業務アプリ開発の各工程を、Claude Code のプラグインで支えています。工程の区切りごとに人がレビューし、承認してから次の工程へ進みます。
+| サービス | 内容 |
+| --- | --- |
+| Web・アプリ・組み込みの開発 | AI エージェントを使い、Web・スマホ・組み込みのソフトウェアを短い期間で開発します。 |
+| AI 活用の相談 | 業務のどこに AI を使い、どこを人が判断するかを一緒に決めます。 |
+| AI アシスタントの開発 | 問い合わせ対応や書類づくりを手伝う AI を、最後の判断を人に残す形で作ります。 |
+| 技術者の支援 | 組み込みから Web まで、お客さまの開発チームで設計から試験までを担当します。 |
 
-<!-- flow:start -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <img src="assets/flow-light.svg" alt="開発フローの図。要件定義（なし） → 設計（なし） → 実装（なし） → 点検（なし）。工程の区切りごとに人がレビューする。" width="100%">
-</picture>
+## 公開しているツール
 
-| 工程 | プラグイン | 内容 | 更新 |
-| --- | --- | --- | --- |
-<!-- flow:end -->
+### [pipe-in](https://github.com/nok-Inc-jp/nok-pipe-in)
+
+要件メモから、要件定義 → 設計 → テスト先行 → 実装 → 検証 を Claude で順に進める開発パイプラインです。段の区切りごとに止まり、人が確かめて承認してから次へ進みます。
+
+<details>
+<summary>試す</summary>
+
+```bash
+git clone https://github.com/nok-Inc-jp/nok-pipe-in.git && cd nok-pipe-in
+pip install -e .
+pipe-in --project ~/src/myapp --text "ユーザー一覧に CSV 出力ボタンを追加したい"
+```
+
+Claude Code のプラグインとしても入れられます。
+
+```text
+/plugin marketplace add nok-Inc-jp/nok-pipe-in
+/plugin install pipe-in@pipe-in
+```
+
+段ごとに Claude を呼ぶので、利用料がかかります。必要なものや注意は [pipe-in の README](https://github.com/nok-Inc-jp/nok-pipe-in#すぐ試す) にあります。
+
+</details>
 
 ## 開発状況
 
@@ -44,37 +64,4 @@
 <sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-12</sub>
 <!-- activity:end -->
 
-### 最近の更新
-
-<!-- recent:start -->
-- 12/09 · **nok-pipe-in** · [D0104：検査の道具の写し（tools/kanna\_prove.py）を新しい版にそろえる](https://github.com/nok-Inc-jp/nok-pipe-in/pull/169)
-- 12/09 · **nok-pipe-in** · [外の命令にあるフックを証明に入れ、道具の写しの確かめを CI に足す（D0104）](https://github.com/nok-Inc-jp/nok-pipe-in/pull/168)
-- 12/04 · **nok-pipe-in** · [実行パネルの進む動きとやり直しの見せ方を設定で選び、点滅をなくして止めるボタンと読み上げを足す（D0102）](https://github.com/nok-Inc-jp/nok-pipe-in/pull/163)
-- 11/20 · **nok-pipe-in** · [antenna の回が、公式の文書が根拠の小さな変更だけを自分で main に入れる（D0101）](https://github.com/nok-Inc-jp/nok-pipe-in/pull/158)
-- 11/14 · **nok-pipe-in** · [プラグインの eval の採点の取りこぼしを直し、見本と残した記録への当て直しと haiku のラウンドで確かめる（D…](https://github.com/nok-Inc-jp/nok-pipe-in/pull/154)
-<!-- recent:end -->
-
-## クイックスタート
-
-<details>
-<summary>Claude Code にプラグインを追加する</summary>
-
-```bash
-/plugin marketplace add nok-Inc-jp/nok-plugins
-/plugin install pipe-in@nok-plugins
-```
-
-</details>
-
-<details>
-<summary>pipe-in で開発パイプラインを動かす</summary>
-
-```bash
-git clone https://github.com/nok-Inc-jp/nok-pipe-in.git && cd nok-pipe-in
-pip install -e .
-pipe-in --project ~/src/myapp --text "ユーザー一覧に CSV 出力ボタンを追加したい"
-```
-
-</details>
-
-<sub>このページの図と数字は、GitHub Actions が6時間ごとに更新しています（[実行履歴](https://github.com/nok-Inc-jp/.github/actions/workflows/update-profile.yml)）。</sub>
+<sub>このページの数字とグラフは、GitHub Actions が6時間ごとに更新しています。</sub>
