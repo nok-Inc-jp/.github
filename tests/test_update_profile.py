@@ -1,5 +1,6 @@
 import json
 import pathlib
+import re
 import shutil
 import sys
 import tempfile
@@ -11,7 +12,8 @@ import update_profile as up  # noqa: E402
 
 FIXTURE = ROOT / "tests" / "fixture.json"
 NOW = "2026-11-27T09:00:00+00:00"  # 日本時間 11/27（金）18:00。今週は 11/23 から
-LEAKS = ("secret-tool", "secret-konomi", "秘密")
+LEAKS = ("secret-tool", "秘密")
+PUBLIC_REPOS = {"nok-pipe-in", ".github"}  # このページからリンクしてよいリポジトリ（公開しているもの）
 
 
 class UpdateProfileTest(unittest.TestCase):
@@ -51,44 +53,6 @@ class UpdateProfileTest(unittest.TestCase):
         self.assertEqual(s["private"][-1], 2)
         self.assertEqual(s["touched"], {"public": 1, "private": 1})
 
-    def test_recent(self):
-        text = self.run_at()
-        recent = [line for line in text.splitlines() if line.startswith("- ")]
-        self.assertEqual(
-            recent,
-            [
-                "- 11/23 · **nok-pipe-in** · [パイプを足す](https://github.com/nok-Inc-jp/nok-pipe-in/pull/160)",
-                "- 11/21 · **nok-plugins** · [fushin・toryo・takumi を一覧に足す](https://github.com/nok-Inc-jp/nok-plugins/pull/7)",
-                "- 11/10 · **nok-plugins** · [表の \\[縦線\\] \\| を \\*壊さない\\* &lt;b&gt;太字&lt;/b&gt;](https://github.com/nok-Inc-jp/nok-plugins/pull/6)",
-            ],
-        )  # chore は出さず、feat(...): は外す
-
-    def test_flow_public_only(self):
-        text = self.run_at()
-        # 公開リポジトリにある pipe-in だけ日付を出し、リンクも本体へ。非公開にあるものは日付を出さず、一覧へリンクする
-        self.assertIn("| 実装 | [pipe-in](https://github.com/nok-Inc-jp/nok-pipe-in) |", text)
-        self.assertIn("| 11/21 |", text)
-        self.assertIn("| 要件定義 | [fushin](https://github.com/nok-Inc-jp/nok-plugins) | 業務をヒアリングし、要件シートにまとめる | — |", text)
-        self.assertIn("| その他 | [shinjin](https://github.com/nok-Inc-jp/nok-plugins) | 新しく足したプラグイン | — |", text)
-        self.assertNotIn("11/27", self.svg("flow"))
-        for leak in LEAKS:
-            self.assertNotIn(leak, text)
-
-    def test_flow_with_private(self):
-        text = self.run_at(private=True)
-        self.assertIn("| その他 | [fude](https://github.com/nok-Inc-jp/nok-plugins) | 原稿をサイト・Zenn・Qiita・note 向けに書き出す | **11/27** |", text)
-        self.assertIn("| 実装 | [konomi](https://github.com/nok-Inc-jp/nok-plugins) |", text)
-        self.assertIn("| 11/23 |", text)  # 4日前なので強調しない
-        flow = self.svg("flow", "dark")
-        self.assertIn(">11/27<", flow)
-        self.assertIn(">11/23<", flow)  # 実装の段は pipe-in と konomi の新しい方
-        self.assertIn('fill="#7cc0ff"/>', flow)  # 3日以内は塗りの札で強調
-        for leak in LEAKS:
-            self.assertNotIn(leak, text)
-            for name in ("flow", "stats", "weeks"):
-                for theme in ("light", "dark"):
-                    self.assertNotIn(leak, self.svg(name, theme))
-
     def test_activity_text(self):
         text = self.run_at()
         self.assertIn("直近12週にマージした PR は 4 件（公開リポジトリ）。今週は 1 件。今週更新があったリポジトリは 1 件。", text)
@@ -98,11 +62,37 @@ class UpdateProfileTest(unittest.TestCase):
         self.assertIn("直近12週にマージした PR は 6 件（うち公開リポジトリ 4 件）。今週は 3 件。今週更新があったリポジトリは 2 件。", text)
         self.assertIn("非公開（件数のみ）", self.svg("weeks"))
 
+    def test_private_names_do_not_leak(self):
+        text = self.run_at(private=True)
+        for leak in LEAKS:
+            self.assertNotIn(leak, text)
+            for name in ("stats", "weeks"):
+                for theme in ("light", "dark"):
+                    self.assertNotIn(leak, self.svg(name, theme))
+
+    def test_only_activity_assets(self):
+        self.run_at()
+        self.assertEqual(sorted(p.name for p in (self.dir / "assets").iterdir()),
+                         ["stats-dark.svg", "stats-light.svg", "weeks-dark.svg", "weeks-light.svg"])
+
+    def test_readme_links(self):
+        text = (ROOT / "profile" / "README.md").read_text(encoding="utf-8")
+        # 組織のリポジトリへのリンクは、公開しているものだけにする（非公開は外の人には開けない）
+        linked = set(re.findall(r"github\.com/nok-Inc-jp/([A-Za-z0-9_.-]+?)(?:\.git)?(?=[/#\s\"')]|$)", text))
+        self.assertTrue(linked)
+        self.assertLessEqual(linked, PUBLIC_REPOS)
+        # プラグインのマーケットプレイスも公開しているものだけ
+        for repo in re.findall(r"marketplace add nok-Inc-jp/([A-Za-z0-9_.-]+)", text):
+            self.assertIn(repo, PUBLIC_REPOS)
+        # 会社のサイトは www つきの正しい住所へ
+        self.assertNotRegex(text, r"https://nok-inc\.jp")
+        self.assertIn("https://www.nok-inc.jp/contact", text)
+
     def test_svgs_are_well_formed(self):
         import xml.dom.minidom
 
         self.run_at(private=True)
-        for name in ("flow", "stats", "weeks"):
+        for name in ("stats", "weeks"):
             for theme in ("light", "dark"):
                 doc = xml.dom.minidom.parseString(self.svg(name, theme))
                 self.assertEqual(doc.documentElement.getAttribute("role"), "img")
