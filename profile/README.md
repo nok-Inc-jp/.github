@@ -61,14 +61,14 @@ Claude Code のプラグインとしても入れられます。
 <!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 98 件（公開リポジトリ）。今週は 2 件。今週更新があったリポジトリは 2 件。" width="100%">
+  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 100 件（公開リポジトリ）。今週は 0 件。今週更新があったリポジトリは 0 件。" width="100%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
-  <img src="assets/weeks-light.svg" alt="週ごとにマージした PR の棒グラフ。09/28 の週から今週までの12週分。最も多いのは 10/19 の週の 45 件。" width="100%">
+  <img src="assets/weeks-light.svg" alt="週ごとにマージした PR の棒グラフ。10/05 の週から今週までの12週分。最も多いのは 10/19 の週の 45 件。" width="100%">
 </picture>
 
-<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-20</sub>
+<sub>各リポジトリの既定ブランチにマージされた PR の数です（bot によるものを除く）。公開リポジトリのみ集計しています。最終更新 2026-12-21</sub>
 <!-- activity:end -->
 
 <sub>このページの数字とグラフは、GitHub Actions が6時間ごとに更新しています。</sub>
