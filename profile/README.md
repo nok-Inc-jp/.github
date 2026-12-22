@@ -61,7 +61,7 @@ Claude Code のプラグインとしても入れられます。
 <!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 107 件（公開リポジトリ）。今週は 7 件。今週更新があったリポジトリは 2 件。" width="100%">
+  <img src="assets/stats-light.svg" alt="開発状況。直近12週にマージした PR は 110 件（公開リポジトリ）。今週は 10 件。今週更新があったリポジトリは 2 件。" width="100%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/weeks-dark.svg">
